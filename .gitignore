@@ -1,5 +1,7 @@
 # Virtualenv
 # http://iamzed.com/2009/05/07/a-primer-on-virtualenv/
+*.json
+
 .Python
 [Bb]in
 [Ii]nclude
@@ -10,6 +12,6 @@
 pyvenv.cfg
 .venv
 pip-selfcheck.json
-__pycache__
+*__pycache__
 .vscode
 service_account.json
